@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="株式会社Grace Unityは、助産院経営と講師業を通じて、女性と家族に寄り添うケアと学びを提供します。">
+    <title>株式会社Grace Unity | すべての女性に、優しさと結びつきを</title>
+
+    <!-- Tailwind CSS CDN: Cloudflare Pages へ index.html 単体で配置できます -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        grace: {
+                            ivory: '#FFFDF8',
+                            cream: '#F8F1E8',
+                            mist: '#EFE8DF',
+                            taupe: '#8B7564',
+                            brown: '#5D4A3E',
+                            gold: '#C99D68',
+                            rose: '#DAB7A8',
+                            charcoal: '#2F2926'
+                        }
+                    },
+                    boxShadow: {
+                        soft: '0 24px 80px rgba(93, 74, 62, 0.12)',
+                        card: '0 18px 50px rgba(93, 74, 62, 0.10)'
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background: #FFFDF8;
+            color: #2F2926;
+            letter-spacing: 0.02em;
+        }
+
+        h1, h2, h3, .font-serif {
+            font-family: 'Noto Serif JP', serif;
+        }
+
+        .hero-bg {
+            background-image:
+                linear-gradient(90deg, rgba(47, 41, 38, 0.66), rgba(47, 41, 38, 0.18)),
+                url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&q=80&w=2200');
+            background-position: center;
+            background-size: cover;
+        }
+
+        .section-label::before {
+            content: '';
+            display: inline-block;
+            width: 42px;
+            height: 1px;
+            margin-right: 14px;
+            vertical-align: middle;
+            background: currentColor;
+        }
+
+        .soft-orb {
+            position: absolute;
+            border-radius: 9999px;
+            filter: blur(1px);
+            opacity: 0.72;
+            pointer-events: none;
+        }
+
+        .text-balance {
+            text-wrap: balance;
+        }
+
+        @media (max-width: 768px) {
+            .hero-bg {
+                background-image:
+                    linear-gradient(180deg, rgba(47, 41, 38, 0.66), rgba(47, 41, 38, 0.34)),
+                    url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&q=80&w=1600');
+            }
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden bg-grace-ivory text-grace-charcoal">
+
+    <!-- Header -->
+    <header class="fixed inset-x-0 top-0 z-50 border-b border-white/30 bg-grace-ivory/86 backdrop-blur-xl">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
+            <a href="#top" class="group inline-flex items-center gap-3" aria-label="Grace Unity トップへ戻る">
+                <span class="grid h-10 w-10 place-items-center rounded-full bg-grace-charcoal text-sm font-semibold text-white shadow-card">GU</span>
+                <span class="leading-tight">
+                    <span class="block font-serif text-lg font-semibold tracking-[0.16em] text-grace-brown">Grace Unity</span>
+                    <span class="block text-[10px] uppercase tracking-[0.28em] text-grace-taupe">Midwifery & Education</span>
+                </span>
+            </a>
+
+            <nav class="hidden items-center gap-8 text-xs font-medium uppercase tracking-[0.22em] text-grace-brown md:flex" aria-label="メインナビゲーション">
+                <a href="#concept" class="transition hover:text-grace-gold">Concept</a>
+                <a href="#services" class="transition hover:text-grace-gold">Services</a>
+                <a href="#profile" class="transition hover:text-grace-gold">Profile</a>
+                <a href="#company" class="transition hover:text-grace-gold">Company</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Hero -->
+        <section class="hero-bg relative flex min-h-screen items-center overflow-hidden pt-24 text-white">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-grace-ivory"></div>
+            <div class="soft-orb right-[-70px] top-28 h-56 w-56 bg-grace-rose/30"></div>
+            <div class="soft-orb bottom-28 left-[-90px] h-72 w-72 bg-grace-gold/20"></div>
+
+            <div class="relative mx-auto grid w-full max-w-7xl items-center gap-10 px-5 pb-24 pt-10 md:grid-cols-[1.4fr_0.95fr] md:px-8">
+                <div class="max-w-3xl">
+                    <p class="mb-6 inline-flex items-center rounded-full border border-white/35 bg-white/12 px-5 py-2 text-xs font-medium tracking-[0.22em] backdrop-blur-md">
+                        GRACE UNITY CO., LTD.
+                    </p>
+                    <h1 class="font-serif text-4xl font-semibold leading-[1.32] tracking-[0.08em] text-balance md:text-6xl lg:text-7xl">
+                        すべての女性に<br>優しさと結びつきを
+                    </h1>
+                    <p class="mt-8 max-w-2xl text-base font-light leading-9 text-white/88 md:text-lg">
+                        新しい命の誕生、そして母としての歩みに寄り添いながら、確かな知識と温かなケアで、家族の未来をしなやかに支えます。
+                    </p>
+                    <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+                        <a href="#concept" class="inline-flex items-center justify-center rounded-full bg-white px-7 py-3 text-sm font-semibold tracking-[0.18em] text-grace-brown shadow-soft transition hover:-translate-y-0.5 hover:bg-grace-cream">
+                            CONCEPTを見る
+                        </a>
+                        <a href="#services" class="inline-flex items-center justify-center rounded-full border border-white/55 px-7 py-3 text-sm font-semibold tracking-[0.18em] text-white backdrop-blur-md transition hover:-translate-y-0.5 hover:bg-white/12">
+                            事業内容へ
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hidden justify-end md:flex">
+                    <div class="relative w-full max-w-md rounded-[2.5rem] border border-white/26 bg-white/14 p-6 shadow-soft backdrop-blur-xl">
+                        <p class="font-serif text-2xl leading-relaxed text-white">
+                            Grace is the quiet strength that nurtures life. Unity is the warmth that connects each step.
+                        </p>
+                        <div class="mt-8 grid grid-cols-2 gap-3 text-sm text-white/82">
+                            <div class="rounded-3xl bg-white/12 p-5">
+                                <span class="block text-2xl font-semibold">Care</span>
+                                <span class="mt-2 block text-xs leading-6">産前産後に寄り添う<br>専門的な支援</span>
+                            </div>
+                            <div class="rounded-3xl bg-white/12 p-5">
+                                <span class="block text-2xl font-semibold">Learn</span>
+                                <span class="mt-2 block text-xs leading-6">経験に基づく実践的な学び</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Concept -->
+        <section id="concept" class="relative px-5 py-24 md:px-8 md:py-32">
+            <div class="soft-orb left-1/2 top-10 h-80 w-80 -translate-x-1/2 bg-grace-cream"></div>
+            <div class="relative mx-auto grid max-w-7xl gap-14 md:grid-cols-[0.9fr_1.1fr] md:items-center">
+                <div class="relative">
+                    <div class="absolute -left-4 -top-4 h-full w-full rounded-[2.5rem] border border-grace-gold/30"></div>
+                    <img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?auto=format&fit=crop&q=80&w=1200" alt="穏やかな時間を共有する人々" class="relative h-[420px] w-full rounded-[2.5rem] object-cover shadow-soft md:h-[560px]">
+                    <div class="absolute -bottom-8 right-6 max-w-xs rounded-3xl bg-white/92 p-6 shadow-card backdrop-blur-md">
+                        <p class="text-sm leading-7 text-white">
+                            一人ひとりの声に耳を傾け、安心して頼れる場所をつくります。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="md:pl-8">
+                    <p class="section-label text-xs font-semibold uppercase tracking-[0.28em] text-grace-gold">Concept</p>
+                    <h2 class="mt-5 font-serif text-3xl font-semibold leading-[1.55] tracking-[0.08em] text-balance text-grace-brown md:text-5xl">
+                        生命の尊厳を守り、個々の輝きをサポートする。
+                    </h2>
+                    <div class="mt-8 space-y-6 text-base leading-9 text-grace-taupe">
+                        <p>
+                            「Grace Unity」という名前には、優美さをもって寄り添うこと、そして人と人との結びつきによって支え合うことへの想いを込めています。
+                        </p>
+                        <p>
+                            助産院経営を通じて母子の心身の健康を守り、講師業を通じて正しい知識と技術を次世代へ繋ぐこと。私たちは、専門的な知見と温かな対話をもって、地域社会の健やかな成長に貢献します。
+                        </p>
+                    </div>
+                    <blockquote class="mt-10 rounded-[2rem] border-l-4 border-grace-gold bg-white px-7 py-6 font-serif text-xl leading-relaxed text-grace-brown shadow-card">
+                        独りではない、支え合う強さと心地よさを。
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="bg-grace-cream px-5 py-24 md:px-8 md:py-32">
+            <div class="mx-auto max-w-7xl">
+                <div class="mx-auto max-w-4xl text-center">
+                    <p class="text-xs font-semibold uppercase tracking-[0.28em] text-grace-gold">Services</p>
+                    <h2 class="mt-4 font-serif text-3xl font-semibold tracking-[0.08em] text-grace-brown md:text-5xl">事業内容</h2>
+                    <p class="mt-6 leading-8 text-grace-taupe">
+                        女性と家族の節目に寄り添うケアと、現場で培った知見を社会へ還元する教育活動を軸に、安心の輪を広げています。
+                    </p>
+                </div>
+
+                <div class="mt-16 grid gap-8 md:grid-cols-2">
+                    <article class="group overflow-hidden rounded-[2.25rem] bg-white shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft">
+                        <div class="relative h-72 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&q=80&w=1200" alt="やわらかな光が入るケアルーム" class="h-full w-full object-cover transition duration-700 group-hover:scale-105">
+                            <span class="absolute left-6 top-6 rounded-full bg-white/88 px-4 py-2 text-xs font-semibold tracking-[0.2em] text-grace-brown backdrop-blur-md">01 CARE</span>
+                        </div>
+                        <div class="p-8 md:p-10">
+                            <h3 class="font-serif text-2xl font-semibold tracking-[0.08em] text-grace-brown">助産院経営</h3>
+                            <p class="mt-5 leading-8 text-grace-taupe">
+                                産前産後のケア、母乳相談、育児支援など、お母様と赤ちゃんの絆を深めるためのトータルサポートを提供します。一人ひとりの「産む力・育つ力」を信じ、安心して過ごせる環境を整えます。
+                            </p>
+                            <ul class="mt-7 grid gap-3 text-sm text-grace-brown sm:grid-cols-2">
+                                <li class="rounded-full bg-grace-ivory px-4 py-3">産前産後ケア</li>
+                                <li class="rounded-full bg-grace-ivory px-4 py-3">母乳・育児相談</li>
+                                <li class="rounded-full bg-grace-ivory px-4 py-3">親子の心身サポート</li>
+                                <li class="rounded-full bg-grace-ivory px-4 py-3">地域子育て支援</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="group overflow-hidden rounded-[2.25rem] bg-white shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft">
+                        <div class="relative h-72 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1200" alt="講座で対話する参加者" class="h-full w-full object-cover transition duration-700 group-hover:scale-105">
+                            <span class="absolute left-6 top-6 rounded-full bg-white/88 px-4 py-2 text-xs font-semibold tracking-[0.2em] text-grace-brown backdrop-blur-md">02 EDUCATION</span>
+                        </div>
+                        <div class="p-8 md:p-10">
+                            <h3 class="font-serif text-2xl font-semibold tracking-[0.08em] text-grace-brown">講師業</h3>
+                            <p class="mt-5 leading-8 text-grace-taupe">
+                                専門家向けセミナー、自治体での講演、プレママ・パパ向けワークショップを開催。豊富な臨床経験に基づいた「生きた知識」を、分かりやすく心に届く形でお伝えします。
+                            </p>
+                            <ul class="mt-7 grid gap-3 text-sm text-grace-brown sm:grid-cols-2">
+                                <li class="rounded-full bg-grace-ivory px-4 py-3">専門家向け研修</li>
+                                <li class="rounded-full bg-grace-ivory px-4 py-3">自治体講演</li>
+                                <li class="rounded-full bg-grace-ivory px-4 py-3">親向け講座</li>
+                                <li class="rounded-full bg-grace-ivory px-4 py-3">次世代育成支援</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profile -->
+        <section id="profile" class="relative px-5 py-24 md:px-8 md:py-32">
+            <div class="mx-auto grid max-w-7xl gap-12 md:grid-cols-[0.8fr_1.2fr] md:items-start">
+                <div class="md:sticky md:top-28">
+                    <p class="section-label text-xs font-semibold uppercase tracking-[0.28em] text-grace-gold">Representative</p>
+                    <h2 class="mt-5 font-serif text-3xl font-semibold leading-snug tracking-[0.08em] text-grace-brown md:text-5xl">代表プロフィール</h2>
+                    <div class="mt-8 rounded-[2rem] bg-grace-charcoal p-8 text-white shadow-soft">
+                        <p class="text-sm uppercase tracking-[0.28em] text-grace-gold">Director</p>
+                        <p class="mt-4 font-serif text-3xl font-semibold tracking-[0.08em]">渡辺 雅美</p>
+                        <p class="mt-2 text-sm tracking-[0.2em] text-white/62">Masami Watanabe</p>
+                    </div>
+                </div>
+
+                <div class="rounded-[2.25rem] border border-grace-mist bg-white p-8 shadow-card md:p-12">
+                    <div class="space-y-6 leading-9 text-grace-taupe">
+                        <p>
+                            長年にわたり助産師として数多くの生命の誕生に立ち会う中で、医療的なケアだけでなく、対話を通じた心のサポートがいかに重要かを実感し、独立しました。
+                        </p>
+                        <p>
+                            現在は、株式会社Grace Unityの代表として、現場でのケアと並行し、全国各地で講師として登壇。最新の知見と現場でのリアルな体験を織り交ぜた講演は、多くの参加者から高い評価を得ています。
+                        </p>
+                    </div>
+
+                    <div class="mt-10 grid gap-6 border-t border-grace-mist pt-10 md:grid-cols-2">
+                        <div class="rounded-[1.5rem] bg-grace-ivory p-6">
+                            <h3 class="font-serif text-xl font-semibold text-grace-brown">資格・所属</h3>
+                            <ul class="mt-5 space-y-3 text-sm leading-7 text-grace-taupe">
+                                <li>助産師免許</li>
+                                <li>看護師免許</li>
+                                <li>各種子育て支援団体所属</li>
+                            </ul>
+                        </div>
+                        <div class="rounded-[1.5rem] bg-grace-ivory p-6">
+                            <h3 class="font-serif text-xl font-semibold text-grace-brown">専門領域</h3>
+                            <ul class="mt-5 space-y-3 text-sm leading-7 text-grace-taupe">
+                                <li>産後ケア・母乳育児支援</li>
+                                <li>メンタルヘルスサポート</li>
+                                <li>次世代育成支援教育</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company -->
+        <section id="company" class="bg-grace-charcoal px-5 py-24 text-white md:px-8 md:py-32">
+            <div class="mx-auto grid max-w-7xl gap-12 md:grid-cols-[1fr_1fr] md:items-center">
+                <div>
+                    <p class="section-label text-xs font-semibold uppercase tracking-[0.28em] text-grace-gold">Company Info</p>
+                    <h2 class="mt-5 font-serif text-3xl font-semibold tracking-[0.08em] md:text-5xl">会社概要</h2>
+                    <p class="mt-7 max-w-xl leading-8 text-white/70">
+                        地域に根ざした専門的な支援と、学びを通じた社会貢献を両輪に、<br>女性と家族の安心を育みます。
+                    </p>
+                </div>
+
+                <div class="rounded-[2.25rem] border border-white/12 bg-white/[0.06] p-8 shadow-soft backdrop-blur-md md:p-10">
+                    <dl class="divide-y divide-white/10">
+                        <div class="grid gap-2 py-6 md:grid-cols-[160px_1fr]">
+                            <dt class="text-xs font-semibold uppercase tracking-[0.24em] text-grace-gold">Company Name</dt>
+                            <dd class="text-lg">株式会社Grace Unity</dd>
+                        </div>
+                        <div class="grid gap-2 py-6 md:grid-cols-[160px_1fr]">
+                            <dt class="text-xs font-semibold uppercase tracking-[0.24em] text-grace-gold">Director</dt>
+                            <dd class="text-lg">渡辺 雅美</dd>
+                        </div>
+                        <div class="grid gap-2 py-6 md:grid-cols-[160px_1fr]">
+                            <dt class="text-xs font-semibold uppercase tracking-[0.24em] text-grace-gold">Address</dt>
+                            <dd class="leading-8 text-white/78">〒703-8263 岡山県岡山市中区倉益131-81</dd>
+                        </div>
+                    </dl>
+                    <a href="https://www.google.com/maps/search/?api=1&query=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E4%B8%AD%E5%8C%BA%E5%80%89%E7%9B%8A131-81" target="_blank" rel="noopener noreferrer" class="mt-8 inline-flex w-full items-center justify-center rounded-full bg-white px-7 py-4 text-sm font-semibold tracking-[0.18em] text-grace-brown transition hover:-translate-y-0.5 hover:bg-grace-cream">
+                        Google Mapsで所在地を見る
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-grace-ivory px-5 py-12 text-center md:px-8">
+        <p class="font-serif text-xl font-semibold tracking-[0.24em] text-grace-brown">Grace Unity</p>
+        <p class="mt-4 text-xs uppercase tracking-[0.22em] text-grace-taupe">© 2024 Grace Unity Co., Ltd. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
